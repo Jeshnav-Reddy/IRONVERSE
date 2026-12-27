@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRONVERSE | 3D Fitness Experience</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- INTRO SCREEN -->
+  <main class="intro-screen" id="introScreen">
+    <div class="background-glow"></div>
+    <div class="grid-floor"></div>
+
+    <div class="top-label">
+      <span>IRONVERSE</span>
+      <span>3D FITNESS EXPERIENCE</span>
+    </div>
+
+    <div id="scene-container"></div>
+
+    <div class="intro-content">
+      <p class="eyebrow">BEYOND YOUR LIMITS</p>
+      <h1>IRON<span>VERSE</span></h1>
+      <p class="instruction" id="instruction">
+        CLICK THE DUMBBELL TO ENTER
+      </p>
+    </div>
+
+    <div class="bottom-label">
+      <span>POWER · STRENGTH · EVOLUTION</span>
+      <span>EST. 2026</span>
+    </div>
+
+    <div class="transition-overlay" id="transitionOverlay">
+      <div class="warp-stars" id="warpStars"></div>
+      <div class="warp-center"></div>
+      <div class="warp-text">ENTERING IRONVERSE</div>
+    </div>
+  </main>
+
+  <!-- GYM HOMEPAGE -->
+  <section class="home-screen" id="homeScreen">
+
+    <nav class="home-nav">
+      <a href="#" class="logo">IRON<span>VERSE</span></a>
+
+      <div class="nav-links">
+        <a href="#about">ABOUT</a>
+        <a href="#programs">PROGRAMS</a>
+        <a href="#facilities">FACILITIES</a>
+        <a href="#membership">MEMBERSHIP</a>
+      </div>
+
+      <a href="#membership" class="join-button">JOIN NOW ↗</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-section" id="about">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">WELCOME TO IRONVERSE FITNESS</p>
+
+        <h1>
+          FORGE YOUR<br>
+          <span>STRONGEST</span><br>
+          SELF.
+        </h1>
+
+        <p class="hero-description">
+          Strength is not given. It is built.
+          Challenge yourself, push forward and discover your potential.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#programs" class="primary-button">EXPLORE TRAINING ↗</a>
+          <a href="#facilities" class="secondary-button">DISCOVER MORE</a>
+        </div>
+      </div>
+
+      <div class="hero-side-label">POWER · DISCIPLINE · EVOLUTION</div>
+
+      <div class="hero-bottom">
+        <span>TRAIN HARD. STAY STRONG.</span>
+        <span>01 — 04</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section">
+      <div class="section-heading">
+        <p class="section-tag">01 / THE IRONVERSE EXPERIENCE</p>
+        <h2>MORE THAN A GYM.<br><span>A WAY OF LIFE.</span></h2>
+      </div>
+
+      <p class="about-description">
+        Step into an environment built for focus, strength and progress.
+        From your first workout to your next personal milestone,
+        your journey starts here.
+      </p>
+
+      <a href="#facilities" class="text-link">EXPLORE OUR WORLD ↗</a>
+    </section>
+
+    <!-- FACILITIES -->
+    <section class="facilities-section" id="facilities">
+      <div class="section-heading">
+        <p class="section-tag">02 / BUILT FOR PERFORMANCE</p>
+        <h2>THE SPACE.<br><span>THE EQUIPMENT.</span></h2>
+      </div>
+
+      <div class="facility-grid">
+        <article class="facility-card facility-one">
+          <div class="facility-card-content">
+            <span>01</span>
+            <h3>STRENGTH ZONE</h3>
+            <p>Train with purpose. Build your strength.</p>
+          </div>
+        </article>
+
+        <article class="facility-card facility-two">
+          <div class="facility-card-content">
+            <span>02</span>
+            <h3>FREE WEIGHTS</h3>
+            <p>Every rep moves you forward.</p>
+          </div>
+        </article>
+
+        <article class="facility-card facility-three">
+          <div class="facility-card-content">
+            <span>03</span>
+            <h3>FUNCTIONAL TRAINING</h3>
+            <p>Move better. Perform better.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section class="programs-section" id="programs">
+      <div class="section-heading">
+        <p class="section-tag">03 / FIND YOUR TRAINING</p>
+        <h2>CHOOSE YOUR<br><span>CHALLENGE.</span></h2>
+      </div>
+
+      <div class="program-grid">
+        <article class="program-card">
+          <span class="program-number">01</span>
+          <h3>STRENGTH<br>TRAINING</h3>
+          <p>Build strength through focused resistance training.</p>
+          <a href="#membership">EXPLORE ↗</a>
+        </article>
+
+        <article class="program-card">
+          <span class="program-number">02</span>
+          <h3>FUNCTIONAL<br>FITNESS</h3>
+          <p>Improve movement, balance and everyday performance.</p>
+          <a href="#membership">EXPLORE ↗</a>
+        </article>
+
+        <article class="program-card">
+          <span class="program-number">03</span>
+          <h3>CARDIO<br>TRAINING</h3>
+          <p>Build endurance with varied cardio sessions.</p>
+          <a href="#membership">EXPLORE ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- MEMBERSHIP -->
+    <section class="membership-section" id="membership">
+      <p class="section-tag">04 / YOUR NEXT CHAPTER</p>
+      <h2>YOUR JOURNEY<br>STARTS <span>HERE.</span></h2>
+      <p>Make space for progress. Make every session count.</p>
+      <a href="mailto:hello@ironverse.com" class="primary-button">
+        GET IN TOUCH ↗
+      </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="home-footer">
+      <a href="#" class="logo">IRON<span>VERSE</span></a>
+      <p>POWER · STRENGTH · EVOLUTION</p>
+      <span>© 2026 IRONVERSE. ALL RIGHTS RESERVED.</span>
+    </footer>
+
+  </section>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
